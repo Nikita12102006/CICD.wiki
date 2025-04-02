@@ -21,7 +21,7 @@ dotnet test
 Для автоматизации процесса сборки, тестирования и развертывания можно использовать платформы CI/CD, такие как GitHub Actions, Azure Pipelines или Jenkins. Приведём пример конфигурации для GitHub Actions.
 
 GitHub Actions
-Создайте файл .github/workflows/build.yml в корне вашего проекта.
+Создайте файл .github/workflows/dotnet-desktop.yml в корне вашего проекта.
 Добавьте следующее содержимое в файл:
 ```bash
 name: Build and Test
