@@ -25,7 +25,7 @@ GitHub Actions
 Добавьте следующее содержимое в файл:
 ```bash
 name: Build and Test
-`````
+
 on: [push, pull_request]
 
 jobs:
