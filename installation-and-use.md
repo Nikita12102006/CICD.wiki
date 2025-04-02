@@ -4,10 +4,13 @@
 
 Чтобы установить библиотеку, выполните следующую команду в консоли управления пакетами NuGet:
 
+```bash
 Install-Package CICD
 
+```bash
 Ниже приведён пример использования метода Factorial:
 
+```bash
 using CICD;
 
 public class Program
